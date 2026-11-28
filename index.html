@@ -134,6 +134,7 @@
 
     <!-- === All Vocabularies section === -->
     <section class="w-11/12 mx-auto">
+
       <h1 class="text-5xl font-bold text-center">
         <span class="text-sky-600">Let's</span> Learn Vocabularies
       </h1>
@@ -144,6 +145,16 @@
 
     </section>
 
+    <!-- === Search Section === -->
+    <div class="join flex justify-center items-center py-10">
+      <input id="search-input" type="text" class="input join-item" placeholder="Search Vocabulary Now"/>
+      <button id="search-btn" class="btn btn-primary">Search</button>
+    </div>
+
+    <!-- === Loading Spinner === -->
+     <div id="spinner" class="text-center hidden">
+      <span class="loading loading-spinner loading-xl"></span>
+     </div>
 
     <!-- ===  Word Section === -->
     <section id="word-container" class="w-11/12 mx-auto bg-gray-100 p-10 my-7 grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -151,8 +162,30 @@
         <p class="text-[79716B] font-bangla">আপনি এখনো কোন Lesson Select করেন নি। </p>
         <h2 class="text-[292524] font-bold text-4xl">একটি Lesson Select করুন।</h2>
       </div>
-
     </section>
+
+
+    <!-- Open the modal using ID.showModal() method -->
+    <button class="btn" onclick="my_modal_5.showModal()"></button>
+    
+    <!-- Word Details Modal -->
+    <dialog id="word_modal" class="modal">
+      <div class="modal-box w-11/12 max-w-lg bg-white p-4 sm:p-4">
+
+        <!-- Word Details Container -->
+        <div id="details-container"></div>
+
+        <!-- Learning Button -->
+        <div class="mt-4">
+          <button
+            class="btn bg-[#422AD5] hover:bg-[#3520B5] text-white border-none rounded-lg px-6"
+            onclick="word_modal.close()"
+          >
+            Complete Learning
+          </button>
+        </div>
+      </div>
+    </dialog>
 
     <script src="./scripts/index.js"></script>
   </body>

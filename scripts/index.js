@@ -174,3 +174,39 @@ const searchContainer = document.getElementById('search-btn').addEventListener('
   })
 
 })
+
+// ======= Hero Input Funtionality ===========
+
+
+const heroBtn = document.getElementById('hero-btn');
+
+heroBtn.addEventListener('click', () => {
+  const inputName = document.getElementById('hero-input-name');
+  const inputPassword = document.getElementById('hero-input-password');
+
+  const nameValue = inputName.value.trim();
+  const passwordValue = inputPassword.value.trim();
+
+  // Validate Name
+  if (nameValue === '' && passwordValue === '') {
+    alert('Please enter your name and password.');
+    inputName.focus();
+    return;
+  }
+
+  if (nameValue === '') {
+    alert('Please enter your name.');
+    inputName.focus();
+    return;
+  }
+
+  // Validate Password
+  if (passwordValue === '') {
+    alert('Please enter your password.');
+    inputPassword.focus();
+    return;
+  }
+
+  // Success
+  alert('Your English learning journey starts now!');
+});
